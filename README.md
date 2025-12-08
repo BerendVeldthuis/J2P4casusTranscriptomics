@@ -1,14 +1,13 @@
 # [Transcriptomics voor het identificeren van inflammatoire immuun activiteit bij Reumatoïde Artritis](https://quantum-coder826.github.io/J2P4casusTranscriptomics/)
-<sub>Berend Veldthuis - berend.veldthuis@student.nhlstenden.com - van hall larenstein & NHLstenden</sub>
 
-Reumatoïde Artritis (RA) is een chronische auto-immuunziekte die voorkomt bij 5 op de 1000 mensen,
-voornamelijk bij oudere vrouwen. Het leidt tot langdurige ontstekingen, pijn en stijve gewrichten.
-Wanneer onbehandeld, kan de ziekte leiden tot permanente schade aan de gewrichten,
-vorming van noduli en reumatoïde vasculitis, wat kan leiden tot afsterving van bloedvaten[[1]](#1). 
+<sub>Berend Veldthuis - [berend.veldthuis\@student.nhlstenden.com](mailto:berend.veldthuis@student.nhlstenden.com){.email} - van hall larenstein & NHLstenden</sub>
+
+Reumatoïde Artritis (RA) is een chronische auto-immuunziekte die voorkomt bij 5 op de 1000 mensen, voornamelijk bij oudere vrouwen.
+Het leidt tot langdurige ontstekingen, pijn en stijve gewrichten.
+Wanneer onbehandeld, kan de ziekte leiden tot permanente schade aan de gewrichten, vorming van noduli en reumatoïde vasculitis, wat kan leiden tot afsterving van bloedvaten[[1]](#1).
 Diagnose gebeurt aan de hand van het ziektebeeld en de aanwezigheid van auto-antistoffen.
-Wanneer RA vroeg wordt gediagnosticeerd, kunnen klachten met medicatie worden gemanaged[[2]](#2). 
-De algemene consensus is dat RA wordt veroorzaakt door een combinatie van genetische aanleg en omgevingsfactoren[[6]](#6)
-Veel onderzoeken naar het genetisch aspect trachten specifieke genen en mutaties te koppelen aan RA.
+Wanneer RA vroeg wordt gediagnosticeerd, kunnen klachten met medicatie worden gemanaged[[2]](#2).
+De algemene consensus is dat RA wordt veroorzaakt door een combinatie van genetische aanleg en omgevingsfactoren[[6]](#6) Veel onderzoeken naar het genetisch aspect trachten specifieke genen en mutaties te koppelen aan RA.
 Toch is het belangrijk een algemeen beeld te krijgen van het transcriptoom van patiënten met RA[[3]](#3).
 Daaruit volgt de volgende onderzoeksvraag:
 
@@ -16,21 +15,18 @@ Is er een significante verhoging van de genexpressie in het transcriptoom van pa
 
 De volgende deelvragen worden beantwoord:
 
-* Welke genen zijn het sterkst up-gereguleerd bij personen met RA in vergelijking met gezonde personen?
-* Tot welke biologische processen behoren deze genen?
-* Met welke pathways zijn deze biologische processen geassocieerd?
+-   Welke genen zijn het sterkst up-gereguleerd bij personen met RA in vergelijking met gezonde personen?
+-   Tot welke biologische processen behoren deze genen?
+-   Met welke pathways zijn deze biologische processen geassocieerd?
 
 ## Methoden
 
 Ter het beantwoorden van de onderzoekvraag zijn er 8 patenten benaderd waarvan 4 gezond en 4 met RA.
-De aanwezigheid ban RA in de patenten is \>12 maanden eerder bepaald met een ACPA-test. 
+De aanwezigheid ban RA in de patenten is \>12 maanden eerder bepaald met een ACPA-test.
 Alle samples zijn verkregen met een synoviumbiopt, zie [Tabel 1](#Tab1) Voor een overzicht.
 Het RNA uit de monsters is geïsoleerd en gesequenced.
 
-<a id="Tab1">Tabel1:</a> *Overzicht van de 8 monsters. 
-De controlegroep bestaat uit 4 vrouwen met een gemiddelde leeftijd van 30 jaar. 
-De RA-groep bestaat uit 4 vrouwen met een gemiddelde leeftijd van 60 jaar. 
-De gemiddelde leeftijd van alle deelnemers is 45 jaar.*
+<a id="Tab1">Tabel1:</a> *Overzicht van de 8 monsters. De controlegroep bestaat uit 4 vrouwen met een gemiddelde leeftijd van 30 jaar. De RA-groep bestaat uit 4 vrouwen met een gemiddelde leeftijd van 60 jaar. De gemiddelde leeftijd van alle deelnemers is 45 jaar.*
 
 | SampleName | Leeftijd | Groep   |
 |------------|----------|---------|
@@ -45,14 +41,12 @@ De gemiddelde leeftijd van alle deelnemers is 45 jaar.*
 | SRR4785986 | 60       | RA      |
 | SRR4785988 | 59       | RA      |
 
-Om genen met significante veranderingen in expressie (fold change) te identificeren, 
-zijn alle verkregen reads met `Rsubread-2.22.1` en `Rsamtools-2.24.0` uitgelijnd op het humane referentiegenoom [GRCh38.p14](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/).
-Deze data is gebruikt om een count matrix te genereren. 
+Om genen met significante veranderingen in expressie (fold change) te identificeren, zijn alle verkregen reads met `Rsubread-2.22.1` en `Rsamtools-2.24.0` uitgelijnd op het humane referentiegenoom [GRCh38.p14](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/).
+Deze data is gebruikt om een count matrix te genereren.
 Vervolgens is met `DESeq2-1.48.1` de genexpressie berekend.
 Om biologische processen te koppelen aan de genexpressie is met `goseq-1.60.0` en `GO.db-3.21.0` een Gene Ontology (GO)-analyse uitgevoerd.
-De resultaten hiervan zijn gebruikt om relevante pathways te identificeren op [KEGG.jp](https://www.kegg.jp/) 
-en te visualiseren met `pathview-1.48.0` en `KEGGREST-1.48.0`.
-Zie [Figuur 5](#Fig5) oor een flowchart van het proces. 
+De resultaten hiervan zijn gebruikt om relevante pathways te identificeren op [KEGG.jp](https://www.kegg.jp/) en te visualiseren met `pathview-1.48.0` en `KEGGREST-1.48.0`.
+Zie [Figuur 5](#Fig5) oor een flowchart van het proces.
 Aanvullend gebruikte packages zijn: `BiocManager-1.30.25`, `readr-2.1.5`, `tidyverse-2.0.0` en `EnhancedVolcano-1.26.0`.
 
 ``` mermaid
@@ -101,26 +95,19 @@ flowchart-elk TB
   click dataset "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/tree/main/dataset"
 ```
 
-<a id="Fig5">Figuur 5:</a>
-*Flowchart dataanalyse, alle vierkanten zijn scripts alle cylinder data en parallelogramen resultaten. 
-Alle script bevatten core gebuikte packages en linken naar hun corresponderende bron/script.*
+<a id="Fig5">Figuur 5:</a> *Flowchart dataanalyse, alle vierkanten zijn scripts alle cylinder data en parallelogramen resultaten. Alle script bevatten core gebuikte packages en linken naar hun corresponderende bron/script.*
 
 ## Resultaten
+
 ### De identificatie van signifikant upregulerende genen.
 
-Uit de transcriptomische analyse zijn 2085 genen geïdentificeerd
-met een significante verhoging in expressie (Padj < 0.05).
+Uit de transcriptomische analyse zijn 2085 genen geïdentificeerd met een significante verhoging in expressie (Padj \< 0.05).
 Zie [Figuur1](#Fig1) voor de volcanoplot van alle geïdentificeerde genen.
 [Tabel2](#Tab2) toont de 10 genen met de hoogste log2FoldChange.
 
-![volcanoplot](./results/VolcanoplotWC.png) 
-<a id="Fig1">Figuur1:</a> 
-*Volcanoplot van alle geïdentificeerde genen: gezonde personen versus RA-patiënten.
-Rode punten: Padj < 0.05. Grijze punten: FoldChange < 1.*
+![volcanoplot](./results/VolcanoplotWC.png) <a id="Fig1">Figuur1:</a> *Volcanoplot van alle geïdentificeerde genen: gezonde personen versus RA-patiënten. Rode punten: Padj \< 0.05. Grijze punten: FoldChange \< 1.*
 
-<a id="Tab2">Tabel2:</a> 
-*Top 10 genen (Padj < 0.05), gesorteerd op log2FoldChange. 
-De meeste genen zijn betrokken bij de productie van immunoglobulinen (antilichamen).*
+<a id="Tab2">Tabel2:</a> *Top 10 genen (Padj \< 0.05), gesorteerd op log2FoldChange. De meeste genen zijn betrokken bij de productie van immunoglobulinen (antilichamen).*
 
 | gene name | baseMean | log2FoldChange | lfcSE | stat | pvalue | padj |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|
@@ -135,29 +122,25 @@ De meeste genen zijn betrokken bij de productie van immunoglobulinen (antilicham
 | IGHV4-31 | 136.0188 | 10.00943 | 1.551437 | 6.451719 | 1.105884e-10 | 8.416118e-09 |
 | IGHV1-69-2 | 130.5220 | 9.91000 | 2.507762 | 3.951730 | 7.758815e-05 | 8.840172e-04 |
 
-### Identificatie van biologische processen gerelateerd aan geidentficeerde genen. 
+### Identificatie van biologische processen gerelateerd aan geidentficeerde genen.
 
-Voor de GO-analyse zijn 131 genen geselecteerd met een Padj < 0.01 en een log2FoldChange > 6.
-Deze analyse identificeerde 52 biologische processen (GO:BP termen) met een P-waarde < 0.01.
+Voor de GO-analyse zijn 131 genen geselecteerd met een Padj \< 0.01 en een log2FoldChange \> 6.
+Deze analyse identificeerde 52 biologische processen (<GO:BP> termen) met een P-waarde \< 0.01.
 De top 10 processen staan in [Figuur2](Fig2).
 Opvallend is dat 9 van de 10 processen immuungerelateerd zijn.
-De termen **Immunoglobulin mediated immune response** [[GO:0016064]](https://amigo.geneontology.org/amigo/term/GO:0016064) en 
-**en B cell mediated immunity** [[GO:0019724]](https://amigo.geneontology.org/amigo/term/GO:0019724) 
-hebben het hoogste hitpercentage (~17%). Beide van deze GO termen hebben te maken met een immuun reactie op basis van immunogobine & cytokines.
+De termen **Immunoglobulin mediated immune response** [[GO:0016064]](https://amigo.geneontology.org/amigo/term/GO:0016064) en **en B cell mediated immunity** [[GO:0019724]](https://amigo.geneontology.org/amigo/term/GO:0019724) hebben het hoogste hitpercentage (\~17%).
+Beide van deze GO termen hebben te maken met een immuun reactie op basis van immunogobine & cytokines.
 
-![GOanalysis](./results/GO/GOanalysis.png) 
-<a id="Fig2">Figuur2:</a> *
-Gene Ontology analyse van Biological Process (BP) afgebeeld zijn eerste 10 van alle gevonden BPs*
+![GOanalysis](./results/GO/GOanalysis.png) <a id="Fig2">Figuur2:</a> *Gene Ontology analyse van Biological Process (BP) afgebeeld zijn eerste 10 van alle gevonden BPs*
 
 ### Analyse van pathways relevant tot geidentificeerde biologische processen.
 
 Op basis van de GO-resultaten zijn de pathways [hsa05323](https://www.kegg.jp/entry/hsa05323) & [hsa04620](https://www.kegg.jp/entry/hsa04620) geïdentificeerd.
 
-* [Hsa05323](https://www.kegg.jp/entry/hsa05323) beschrijft in het algemeen RA-processen [(Figuur3)](#Fig3).
-* [Hsa04620](https://www.kegg.jp/entry/hsa04620) betreft de Toll-like receptor signaling pathway [(Figuur4)](#Fig4), betrokken bij het initiëren van inflammatoire immuunreacties. 
+-   [Hsa05323](https://www.kegg.jp/entry/hsa05323) beschrijft in het algemeen RA-processen [(Figuur3)](#Fig3).
+-   [Hsa04620](https://www.kegg.jp/entry/hsa04620) betreft de Toll-like receptor signaling pathway [(Figuur4)](#Fig4), betrokken bij het initiëren van inflammatoire immuunreacties.
 
-Veel van de verhoogd tot expressie gebrachte genen hebben een inflammatoire werking,
-zoals TGFa, IL1, IL6 (kan ook anti-inflammatoir zijn) & IFNa[[4,5]](#4). 
+Veel van de verhoogd tot expressie gebrachte genen hebben een inflammatoire werking, zoals TGFa, IL1, IL6 (kan ook anti-inflammatoir zijn) & IFNa[[4,5]](#4).
 
 ![RA pathway](./results/hsa05323.pathview.png) <a id="Fig3">Figuur3:</a> *KEGG ziekte pathway diagram hsa05323, de algemene processen betrokken bij RA. Groen gekleurde boxen zijn up-regulerende genen rode down-regulernd. Het overgroot gedeelte van de up-gereguleerde genen stimuleert een immuunrespons.*
 
@@ -165,30 +148,64 @@ zoals TGFa, IL1, IL6 (kan ook anti-inflammatoir zijn) & IFNa[[4,5]](#4).
 
 ## Conculsie
 
-De vraag of er een significante verhoging is van genexpressie bij personen met Reumatoïde Artritis is beantwoord
-door het transcriptoom van 8 personen (4 gezond, 4 met RA) te analyseren.
+De vraag of er een significante verhoging is van genexpressie bij personen met Reumatoïde Artritis is beantwoord door het transcriptoom van 8 personen (4 gezond, 4 met RA) te analyseren.
 
-Personen met RA vertonen een verhoogde inflammatoire activiteit van het immuunsysteem [(Figuur 2)](#Fig2),
-blijkend uit verhoogde expressie van genen die betrokken zijn bij de productie van antilichamen
-en pro-inflammatoire cytokinen [(Figuren 3-4)](#Fig3). Deze resultaten komen overeen met de literatuur[[4,5]](#4).
+Personen met RA vertonen een verhoogde inflammatoire activiteit van het immuunsysteem [(Figuur 2)](#Fig2), blijkend uit verhoogde expressie van genen die betrokken zijn bij de productie van antilichamen en pro-inflammatoire cytokinen [(Figuren 3-4)](#Fig3).
+Deze resultaten komen overeen met de literatuur[[4,5]](#4).
 
 ## Bronnen
 
-<a id="1">[1]</a> Aletaha, D., & Smolen, J. S. (2018). Diagnosis and Management of Rheumatoid Arthritis. JAMA, 320(13), 1360. <https://doi.org/10.1001/jama.2018.13103>
+<a id="1">[1]</a> Aletaha, D., & Smolen, J. S.
+(2018).
+Diagnosis and Management of Rheumatoid Arthritis.
+JAMA, 320(13), 1360.
+<https://doi.org/10.1001/jama.2018.13103>
 
-<a id="2">[2]</a> Majithia, V., & Geraci, S. A. (2007). Rheumatoid Arthritis: Diagnosis and Management. The American Journal of Medicine, 120(11), 936–939. <https://doi.org/10.1016/j.amjmed.2007.04.005>
+<a id="2">[2]</a> Majithia, V., & Geraci, S. A.
+(2007).
+Rheumatoid Arthritis: Diagnosis and Management.
+The American Journal of Medicine, 120(11), 936–939.
+<https://doi.org/10.1016/j.amjmed.2007.04.005>
 
-<a id="3">[3]</a> Platzer, A., Nussbaumer, T., Karonitsch, T., Smolen, J. S., & Aletaha, D. (2019). Analysis of gene expression in rheumatoid arthritis and related conditions offers insights into sex-bias, gene biotypes and co-expression patterns. PLOS ONE, 14(7), e0219698. <https://doi.org/10.1371/journal.pone.0219698>
+<a id="3">[3]</a> Platzer, A., Nussbaumer, T., Karonitsch, T., Smolen, J. S., & Aletaha, D.
+(2019).
+Analysis of gene expression in rheumatoid arthritis and related conditions offers insights into sex-bias, gene biotypes and co-expression patterns.
+PLOS ONE, 14(7), e0219698.
+<https://doi.org/10.1371/journal.pone.0219698>
 
-<a id="4">[4]</a> Feldmann, M., Brennan, F. M., & Maini, R. N. (1996). Role of cytokines in rheumatoid arthritis. Annual Review of Immunology, 14(Volume 14, 1996), 397–440. <https://doi.org/10.1146/ANNUREV.IMMUNOL.14.1.397/CITE/REFWORKS>
+<a id="4">[4]</a> Feldmann, M., Brennan, F. M., & Maini, R. N.
+(1996).
+Role of cytokines in rheumatoid arthritis.
+Annual Review of Immunology, 14(Volume 14, 1996), 397–440.
+<https://doi.org/10.1146/ANNUREV.IMMUNOL.14.1.397/CITE/REFWORKS>
 
-<a id="5">[5]</a> Mateen, S., Zafar, A., Moin, S., Qayyum Khan, A., & Zubair, S. (2016). Understanding the role of cytokines in the pathogenesis of rheumatoid arthritis. <https://doi.org/10.1016/j.cca.2016.02.010>
+<a id="5">[5]</a> Mateen, S., Zafar, A., Moin, S., Qayyum Khan, A., & Zubair, S.
+(2016).
+Understanding the role of cytokines in the pathogenesis of rheumatoid arthritis.
+<https://doi.org/10.1016/j.cca.2016.02.010>
 
-<a id="6">[6]</a> Oliver, J. E., & Silman, A. J. (2006). Risk factors for the development of rheumatoid arthritis. Scandinavian Journal of Rheumatology, 35(3), 169–174. <https://doi.org/10.1080/03009740600718080>
+<a id="6">[6]</a> Oliver, J. E., & Silman, A. J.
+(2006).
+Risk factors for the development of rheumatoid arthritis.
+Scandinavian Journal of Rheumatology, 35(3), 169–174.
+<https://doi.org/10.1080/03009740600718080>
 
-# Repo-indeling
+# GitHub gebuik
+Voor deze casus ben ik geinstueerd om gebruik te maken van [GitHub](https://github.com), om mijn biologische data-analyses zo repoduceerbaar mogelijk te maaken.
+GitHub is een platform waarop je code kan bewaren & beheren met GIT, het omschrijft zichzelf als volgd:
+"Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency."
+De software was ontwikkeld door Linus Torvalds voor zijn [linux kernel](https://https://www.kernel.org/category/about.html) project, nu is het de meest gebuikte versie controle systeem wereldwijd.
 
-Naast het uitvoeren van deze casus moet ik ook de repository een logische indeling geven. Hieronder volgt de structuur die ik heb aangehouden.
+Ter het repoduceerbaar maken van de uitgevoerde data-analyses heb ik een lijst/flowchart gemaakt van het hele process en in de repo gezet.
+Deze flowchart linkt naar de scrips die ik gebuikt heb, deze scripts heb ik voorzien van comment en een logisch structuur.
+Bij het maaken van deze scripts heb ik met taakenlijstjes gewerkt van wat ik nodig heb en deze "Featues" stap voor stap geprogarmeerd, en deze stappen zijn door git gedocumenteerd in [commits](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/commits/main/) met logische messages.
+
+Git is bedoeld om code te syncroniseren tussen meerder machines dus dat heb ik ook gedaan, on-the-go heb ik mijn laptop gebuikt en thuis of bij de grote analyse stappen mijn desktop.
+Ter ondersteuning hiervan heb ik script: [`libs.R`](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/libs.R) aangemaakt deze instaleerd alle R-packages gebuikt in dit project,
+en maakt het veel makkelijker om de repo op meerdere machines te zetten, helaas heb ik niet nagedacht over versies. Ook realiseerder ik later dat bestaat [Renv](https://rstudio.github.io/renv/articles/renv.html) die dit probleem veel beter oplost.
+
+Terwijl ik bezig was heb ik ook nagedacht over de meest logische indeling voor de repo, daar is uiteindelijk het stuctuur hieronder uitgekomen.
+Sommige van deze file zitten niet in de repo, dit is omdat ik die in de [.gitignore](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/.gitignore) heb gezet, deze file omschrijft welke files en folders niet in de repo moeten belanden.
 
 ## Mappen
 
