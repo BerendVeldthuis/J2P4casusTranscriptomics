@@ -196,16 +196,15 @@ GitHub is een platform waarop je code kan bewaren & beheren met GIT, het omschri
 "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency."
 De software was ontwikkeld door Linus Torvalds voor zijn [linux kernel](https://https://www.kernel.org/category/about.html) project, nu is het de meest gebuikte versie controle systeem wereldwijd.
 
-Ter het repoduceerbaar maken van de uitgevoerde data-analyses heb ik een lijst/flowchart gemaakt van het hele process en in de repo gezet.
-Deze flowchart linkt naar de scrips die ik gebuikt heb, deze scripts heb ik voorzien van comment en een logisch structuur.
-Bij het maaken van deze scripts heb ik met taakenlijstjes gewerkt van wat ik nodig heb en deze "Featues" stap voor stap geprogarmeerd, en deze stappen zijn door git gedocumenteerd in [commits](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/commits/main/) met logische messages.
+Ter het reproduceerbaar maken van de uitgevoerde data-analyses heb ik een lijst/flowchart gemaakt van het hele proces en in de repo gezet.
+Deze flowchart linkt naar de scrips die ik gebuikt heb, deze scripts heb ik voorzien van commentaar en een logisch structuur.
+Bij het maken van deze scripts heb ik met takenlijst gewerkt van wat ik nodig heb en deze "Featues" stap voor stap geprogrammeerd, en deze stappen zijn door git gedocumenteerd in [commits](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/commits/main/) met logische massages.
 
-Git is bedoeld om code te syncroniseren tussen meerder machines dus dat heb ik ook gedaan, on-the-go heb ik mijn laptop gebuikt en thuis of bij de grote analyse stappen mijn desktop.
-Ter ondersteuning hiervan heb ik script: [`libs.R`](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/libs.R) aangemaakt deze instaleerd alle R-packages gebuikt in dit project,
-en maakt het veel makkelijker om de repo op meerdere machines te zetten, helaas heb ik niet nagedacht over versies. Ook realiseerder ik later dat bestaat [Renv](https://rstudio.github.io/renv/articles/renv.html) die dit probleem veel beter oplost.
+Git is bedoeld om code te synchroniseren tussen meerder machines dus dat heb ik ook gedaan, on-the-go heb ik mijn laptop gebuikt en thuis of bij de grote analyse stappen mijn desktop.
+Ter ondersteuning hiervan heb ik script: [`libs.R`](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/libs.R) aangemaakt deze installeert alle R-packages gebuikt in dit project,
+en maakt het veel makkelijker om de repo op meerdere machines te zetten, helaas heb ik niet nagedacht over versies.
 
-Terwijl ik bezig was heb ik ook nagedacht over de meest logische indeling voor de repo, daar is uiteindelijk het stuctuur hieronder uitgekomen.
-Sommige van deze file zitten niet in de repo, dit is omdat ik die in de [.gitignore](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/.gitignore) heb gezet, deze file omschrijft welke files en folders niet in de repo moeten belanden.
+Terwijl ik bezig was heb ik ook nagedacht over de meest logische indeling voor de repo, daar is uiteindelijk het structuur hieronder uitgekomen. Een aantal files en folders zitten niet in de repo, dat is omdat GitHub de grootte van een commit beperkt en deze files zaten boven die grens. Om te voorkomen dat ik ze per-ongeluk probeer te uploaden heb ik ze toegevoegd aan de [.gitignore](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/.gitignore).
 
 ## Mappen
 
