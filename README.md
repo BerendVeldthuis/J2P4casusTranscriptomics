@@ -191,14 +191,14 @@ Scandinavian Journal of Rheumatology, 35(3), 169–174.
 <https://doi.org/10.1080/03009740600718080>
 
 # Beheren
-Ter het zo reproduceerbaar mogelijk maken van deze biologische data-anayse is deze github pagina opgezet. Git is gebuikt om de versies van scripts, resultaten en het uiteindelijke verslag te beherend. De volgorde om de schripts te draaien is omschreven in de methoden met een flowchart die linkt naar de bestanden, hierbij wordt ook verwezen welke R-packages + versie gebuikt zijn. Verder is de repo op een overzichtelijke wijze ingedeeld omschreven in het Mappen hoofdstuk waar ook omschreven is waarom bepaalde data wel of niet opgenomen is in de repo.
+Ter het zo reproduceerbaar mogelijk maken van deze biologische data-anayse is deze github pagina opgezet. Git is gebuikt om de versies van scripts, resultaten en het uiteindelijke verslag te beherend. De volgorde om de scripts te draaien is omschreven in de methoden met een flowchart die linkt naar de bestanden, hierbij wordt ook verwezen welke R-packages + versie gebruikt zijn. Verder is de repo op een overzichtelijke wijze ingedeeld omschreven in het Mappen hoofdstuk waar ook omschreven is waarom bepaalde data wel of niet opgenomen zijn in de repo.
 
 ## Mappen
 
 -   [`./bams`](./bams) Deze map bevat alle Binary Alignment Maps, zowel de gesorteerde als de niet-gesorteerde varianten. Ze dienen voornamelijk als back-up.
--   [`./dataset`](./dataset) Bevat de *.fasta*-bestanden die de paired-end reads van de sequencingdata vormen. Ook dit is bedoeld als back-up.
+-   [`./dataset`](./dataset) Bevat de *.fasta*-bestanden die de paired-end reads van de sequencing-data vormen. Ook dit is bedoeld als back-up.
 -   [`./results`](./results) Hier worden alle gegenereerde resultaten opgeslagen.
     -   [`./results/GO`](./results/GO) Bevat de *GOseq*-resultaten, die ik apart wil bewaren.
-    -   `./results/KEGG` *pathview* downloadt gegevens van KEGG en dumpt deze normaal gesproken in de working directory van R. Ik wil die rommel liever ergens anders opslaan. **Let op: dit is hulpdata en staat dus niet in de repo.**
+    -   `./results/KEGG` *pathview* downloadt gegevens van KEGG dumpt deze normaal in de working directory van R. Ik wil die rommel liever ergens anders opslaan. **Let op: dit is hulpdata en staat dus niet in de repo.**
 -   [`./scripts`](./scripts) Bevat alle scripts die zijn gebruikt voor het genereren en analyseren van de resultaten. Het script `./scripts/lib.R` is handig omdat hierin alle gebruikte R-packages zijn opgenomen en automatisch geïnstalleerd kunnen worden op de machine van de gebruiker.
 -   [`./refSeqHomoSapiens`](./refSeqHomoSapiens) Bevat het geïndexeerde humane referentiegenoom. **Let op: GitHub staat geen bestanden toe groter dan 100 MB. Deze map bevat ±23 GB aan data en is daarom niet geüpload.**
