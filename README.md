@@ -1,6 +1,6 @@
-# [Transcriptomics voor het identificeren van inflammatoire immuun activiteit bij Reumatoïde Artritis](https://quantum-coder826.github.io/J2P4casusTranscriptomics/)
+# [Transcriptomics voor het identificeren van inflammatoire immuun activiteit bij Reumatoïde Artritis](https://berendveldthuis.github.io/J2P4casusTranscriptomics/)
 
-<sub>Berend Veldthuis - [berend.veldthuis\@student.nhlstenden.com](mailto:berend.veldthuis@student.nhlstenden.com){.email} - van hall larenstein & NHLstenden</sub>
+<sub>Berend Veldthuis - [berend.veldthuis\@student.nhlstenden.com](mailto:berend.veldthuis@student.nhlstenden.com) - van hall larenstein & NHLstenden</sub>
 
 Reumatoïde Artritis (RA) is een chronische auto-immuunziekte die voorkomt bij 5 op de 1000 mensen, voornamelijk bij oudere vrouwen.
 Het leidt tot langdurige ontstekingen, pijn en stijve gewrichten.
