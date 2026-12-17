@@ -83,16 +83,16 @@ flowchart-elk TB
   end
   
   click HG38 "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/"
-  click seq_map "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/seq_mapping.R"
-  click matrix "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/count_matrix.R"
-  click data_ana "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/data_ana.R"
-  click GO_ana "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/GO_analysis.R"
-  click KEGG_ana "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/KEGG_analysis.R"
-  click GO_plot "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/#Fig2"
-  click KEGG_hsa05323 "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/#Fig3"
-  click KEGG_hsa04620 "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/#Fig4"
-  click Volcano "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/#Fig1"
-  click dataset "https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/tree/main/dataset"
+  click seq_map "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/blob/main/scripts/seq_mapping.R"
+  click matrix "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/blob/main/scripts/count_matrix.R"
+  click data_ana "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/blob/main/scripts/data_ana.R"
+  click GO_ana "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/blob/main/scripts/GO_analysis.R"
+  click KEGG_ana "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/blob/main/scripts/KEGG_analysis.R"
+  click GO_plot "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/#Fig2"
+  click KEGG_hsa05323 "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/#Fig3"
+  click KEGG_hsa04620 "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/#Fig4"
+  click Volcano "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/#Fig1"
+  click dataset "https://github.com/BerendVeldthuis/J2P4casusTranscriptomics/tree/main/dataset"
 ```
 
 <a id="Fig5">Figuur 5:</a> *Flowchart dataanalyse, alle vierkanten zijn scripts alle cylinder data en parallelogramen resultaten. Alle script bevatten core gebuikte packages en linken naar hun corresponderende bron/script.*
@@ -190,21 +190,8 @@ Risk factors for the development of rheumatoid arthritis.
 Scandinavian Journal of Rheumatology, 35(3), 169–174.
 <https://doi.org/10.1080/03009740600718080>
 
-# GitHub gebuik
-Voor deze casus ben ik geinstueerd om gebruik te maken van [GitHub](https://github.com), om mijn biologische data-analyses zo repoduceerbaar mogelijk te maaken.
-GitHub is een platform waarop je code kan bewaren & beheren met GIT, het omschrijft zichzelf als volgd:
-"Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency."
-De software was ontwikkeld door Linus Torvalds voor zijn [linux kernel](https://https://www.kernel.org/category/about.html) project, nu is het de meest gebuikte versie controle systeem wereldwijd.
-
-Ter het reproduceerbaar maken van de uitgevoerde data-analyses heb ik een lijst/flowchart gemaakt van het hele proces en in de repo gezet.
-Deze flowchart linkt naar de scrips die ik gebuikt heb, deze scripts heb ik voorzien van commentaar en een logisch structuur.
-Bij het maken van deze scripts heb ik met takenlijst gewerkt van wat ik nodig heb en deze "Featues" stap voor stap geprogrammeerd, en deze stappen zijn door git gedocumenteerd in [commits](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/commits/main/) met logische massages.
-
-Git is bedoeld om code te synchroniseren tussen meerder machines dus dat heb ik ook gedaan, on-the-go heb ik mijn laptop gebuikt en thuis of bij de grote analyse stappen mijn desktop.
-Ter ondersteuning hiervan heb ik script: [`libs.R`](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/scripts/libs.R) aangemaakt deze installeert alle R-packages gebuikt in dit project,
-en maakt het veel makkelijker om de repo op meerdere machines te zetten, helaas heb ik niet nagedacht over versies.
-
-Terwijl ik bezig was heb ik ook nagedacht over de meest logische indeling voor de repo, daar is uiteindelijk het structuur hieronder uitgekomen. Een aantal files en folders zitten niet in de repo, dat is omdat GitHub de grootte van een commit beperkt en deze files zaten boven die grens. Om te voorkomen dat ik ze per-ongeluk probeer te uploaden heb ik ze toegevoegd aan de [.gitignore](https://github.com/Quantum-Coder826/J2P4casusTranscriptomics/blob/main/.gitignore).
+# Beheren
+Ter het zo reproduceerbaar mogelijk maken van deze biologische data-anayse is deze github pagina opgezet. Git is gebuikt om de versies van scripts, resultaten en het uiteindelijke verslag te beherend. De volgorde om de schripts te draaien is omschreven in de methoden met een flowchart die linkt naar de bestanden, hierbij wordt ook verwezen welke R-packages + versie gebuikt zijn. Verder is de repo op een overzichtelijke wijze ingedeeld omschreven in het Mappen hoofdstuk waar ook omschreven is waarom bepaalde data wel of niet opgenomen is in de repo.
 
 ## Mappen
 
